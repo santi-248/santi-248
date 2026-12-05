@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hey there, I'm Santiago 👋
 
-<!--
-**santi-248/santi-248** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Development student based in Mendoza, Argentina, currently studying at **ITU (UNCUYO)**. 
 
-Here are some ideas to get you started:
+I enjoy working close to the backend—designing databases, building REST APIs, and experimenting with Linux servers and Docker containers (including self-hosting my own tools). Lately, I've been focused on writing cleaner architecture and leading full-stack team projects from UML design to deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech & Tools I enjoy working with
+- **Languages:** Java, Python, TypeScript, JavaScript, SQL, C++
+- **Backend & Web:** Node.js, Express, React, HTML5, CSS3
+- **Databases:** MySQL, PostgreSQL (Supabase), MongoDB
+- **DevOps & Environment:** Linux (Ubuntu), Docker, Git, GitHub
+
+#### 🌱 Currently exploring
+- Scalable backend patterns & containerized workflows
+- Full-stack TypeScript applications & database optimization
+
+📫 **Reach out:** [LinkedIn](https://www.linkedin.com/in/santiago-apoud/)
